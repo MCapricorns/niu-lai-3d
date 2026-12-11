@@ -14,7 +14,7 @@
     "test:ai": "node tests/autoplay.mjs"
   },
   "devDependencies": {
-    "eslint": "10.9.1",
+    "eslint": "10.17.0",
     "globals": "17.11.0",
     "prettier": "3.9.6"
   }
